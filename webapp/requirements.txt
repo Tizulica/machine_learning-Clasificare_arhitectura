@@ -1,0 +1,5 @@
+# Folosiți aceeași versiune de TensorFlow ca în Colab (rulați print(tf.__version__) în notebook)
+tensorflow>=2.16
+gradio>=4.0
+pillow
+numpy
